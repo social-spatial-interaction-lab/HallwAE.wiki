@@ -1,3 +1,6 @@
+## -1. Developer Mode
+https://www.youtube.com/watch?v=K3p3P3fCeHo
+
 ## 0. Install HallwAE
 1. Download the APK from https://github.com/social-spatial-interaction-lab/HallwAE/releases/tag/v0.1.6.  
 2. Ensure that Developer Mode is enabled on your Quest 3 or 3S.  
